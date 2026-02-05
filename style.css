@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+}
+
+.hero {
+    position: relative;
+    background-image: url(./images/hero-bg.jfif);
+    background-repeat: no-repeat;
+    background-size: cover; 
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.45);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+}
+
+.btn-green {
+    background-color: #28a745;
+    color: white;
+    border-radius: 6px;
+    padding: 10px 24px;
+}
+
+.btn-green:hover {
+    background-color: #218838;
+    color: white;
+}
+
+.btn-outline-light {
+    border-radius: 6px;
+    padding: 10px 24px;
+}
+
+.button-group{
+    max-width: 320px;   /* Controls button width */
+}
+
+.card {
+    height: 100%;
+}
+
+.info-card img {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    width: 100%;
+}
+
+.info-card.rounded {
+    border-radius: 10px !important;
+}
+
+.green-bg {
+    background: #28a745;
+    border-radius: 100px;
+    height: 100px;
+    width: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.green-bg img {
+    width: 30px;
+}
+
+.choose {
+    background-color: rgba(245,245,220,0.2);
+}
+
+.choose .card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background-color: rgba(245,245,220,0.6);
+    border: none;
+}
+
+.choose .card-body,
+.customers .card-body {
+    padding: 0px;
+}
+
+.customers .rating {
+    color: #28a745;
+    margin-bottom: 15px;
+}
+.customers .card {
+    padding: 30px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    box-shadow: 0px 7px 28.7px -13px rgba(0, 0, 0, 0.25);
+    border:none
+}
+
+.customers .card-body {
+    align-items: start;
+}
+
+.customers .card-text {
+    text-align: left;
+}
+
+.newsletter {
+    background-color: #228B22;
+    padding: 50px 20px;
+}
+
+.news-bg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,.1);
+    margin: 0 auto;
+}
+
+.news-bg img {
+    width: 50px;
+    height: 30px;
+}
+
+.input-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px; /* space between input and button */
+}
+
+.input-group input {
+  flex: 1; /* makes input take available width */
+  padding: 8px;
+    max-width: 400px;
+    border-radius: 10px;
+    border: 0;
+    border-top-right-radius: 10px !important;
+    border-bottom-right-radius: 10px !important;
+}
+
+.input-group button {
+  padding: 8px 16px;
+  background-color: #F5F5DC;
+  border-radius: 10px;
+    border-top-left-radius: 10px !important;
+    border-bottom-left-radius: 10px !important;
+  color: #228B22;
+  border:0
+}
+
+footer {
+    background-color: #090909;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer.py-5 {
+    padding-bottom: 0 !important;
+}
+
+footer img {
+    display: flex;
+}
+
+footer p {
+    text-align: left;
+    color: #AFAFAF;
+    line-height: 20px;
+    font-size: 16px;
+}
+
+footer h5 {
+    text-align: left;
+    color: white;
+    font-size: 20px;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    text-align: left;
+}
+
+footer ul li a {
+    font-size: 16px;
+    text-decoration: none;
+    color: #AFAFAF;
+    line-height: 30px;
+}
+
+.feature .card {
+    box-shadow: 0px 9px 17.9px 0 rgba(0, 0, 0, 0.25);
+    border:none
+}
+
+.feature .card img {
+     height: 200px;      /* Set same height for all images */
+     object-fit: cover;  /* Prevent distortion, crops nicely */    
+}
